@@ -19,7 +19,7 @@
 | S.No | Student Name | ID Number | GitHub Profile |
 | :---: | :--- | :---: | :--- |
 | 1 | **B. Ranga Charvik** (Lead) | `2520040108` | [@charvikbattagiri057](https://github.com/charvikbattagiri057) |
-| 2 | **K. Pavan Karthik** | `2520040071` | Contributor |
+| 2 | **P.Mani kanth** | `2520040090` | Contributor |
 | 3 | **R. Gnaneshwar** | `2520040076` | Contributor |
 
 ---
